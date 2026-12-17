@@ -1,0 +1,42 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/Pelanggan/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+/*
+ | Customer panel: match the dark, amber-accented look of the landing page.
+ */
+.fi-body {
+    @apply bg-neutral-950;
+}
+
+/* Login, register and other simple pages: photo background with dark overlay. */
+.fi-simple-layout {
+    background-image:
+        linear-gradient(to bottom, rgb(10 10 10 / 0.75), rgb(10 10 10 / 0.95)),
+        var(--climis-auth-background, none);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.fi-simple-main {
+    @apply rounded-2xl bg-neutral-900/80 shadow-2xl shadow-black/40 ring-white/10 backdrop-blur-md;
+}
+
+/* Top navigation bar */
+.fi-topbar {
+    @apply border-b border-white/10 bg-neutral-950/80 backdrop-blur-md;
+}
+
+/* Cards, tables and sections */
+.fi-section,
+.fi-ta-ctn,
+.fi-wi-stats-overview-stat {
+    @apply bg-neutral-900 ring-white/10;
+}
+
+.fi-header-heading {
+    font-family: 'Oswald', var(--font-family);
+    @apply uppercase tracking-wide;
+}
